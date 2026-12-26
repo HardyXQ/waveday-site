@@ -272,3 +272,8 @@
   .mail--ghost:hover{background:rgba(124,37,244,.12)}
   .report-form__submit:hover{filter:brightness(1.08)}
 }
+
+/* seven language buttons don't fit next to the logo on phones */
+@media(max-width:560px){
+  .bar--legal{display:flex;flex-wrap:wrap;justify-content:space-between;height:auto;padding-bottom:8px}
+}

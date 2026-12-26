@@ -1,8 +1,9 @@
 (function () {
   var KEY = 'waveday-lang';
-  var LANGS = ['ru', 'uk', 'en'];
-  var RIGHTS = { ru: 'Все права защищены.', uk: 'Всі права захищені.', en: 'All rights reserved.' };
-  var NAV_SITE = { ru: 'Сайт', uk: 'Сайт', en: 'Site' };
+  // only the languages this page has buttons for
+  var LANGS = [].map.call(document.querySelectorAll('[data-set-lang]'), function (b) { return b.getAttribute('data-set-lang'); });
+  var RIGHTS = { ru: 'Все права защищены.', uk: 'Всі права захищені.', en: 'All rights reserved.', es: 'Todos los derechos reservados.', de: 'Alle Rechte vorbehalten.', pt: 'Todos os direitos reservados.', fr: 'Tous droits réservés.' };
+  var NAV_SITE = { ru: 'Сайт', uk: 'Сайт', en: 'Site', es: 'Sitio', de: 'Website', pt: 'Site', fr: 'Site' };
   var TITLES = window.LEGAL_TITLES || {};
   function norm(c) {
     c = String(c || '').toLowerCase().split(/[-_]/)[0];
