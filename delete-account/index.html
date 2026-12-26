@@ -5,35 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Удаление аккаунта и данных — WaveDay</title>
 <meta name="description" content="Как удалить аккаунт WaveDay и связанные данные в приложении или по запросу в поддержку.">
-<meta name="theme-color" content="#150E20">
+<meta name="theme-color" content="#E8E5FD">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" type="image/png" href="../new_logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Pixelify+Sans:wght@400..700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Pixelify+Sans&amp;family=Playfair+Display:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
 <link rel="stylesheet" href="../css/legal.css">
 </head>
 <body>
 <div class="frame">
 <div class="card">
-<header class="bar bar--legal" id="siteBar">
-  <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
-  <nav class="bar__nav bar__nav--legal" aria-label="Documents">
-    <a href="../privacy/">Политика</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/" aria-current="page">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-  </nav>
-  <div class="bar__tools">
-    <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer" data-nav-site>Сайт</a>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
-  </div>
-</header>
+<header class="bar" id="siteBar">
+      <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
+      <nav class="bar__nav" data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-i18n="navSupport">Поддержка</a>
+      </nav>
+      <div class="bar__tools">
+        <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer">wavesign.art</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menuLabel" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobileNav" hidden data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-nav-close data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-nav-close data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-nav-close data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-nav-close data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-nav-close data-i18n="navSupport">Поддержка</a>
+      <a href="../whats-new/" data-nav-close data-i18n="whatsNew">Что нового</a>
+      <a href="../feedback/" data-nav-close data-i18n="footerFeedback">Ошибки и идеи</a>
+    </nav>
 <main class="legal-main">
 <a class="home" href="../" lang="ru" data-lang="ru">&larr; На главную</a>
 <a class="home" href="../" lang="uk" data-lang="uk" hidden>&larr; На головну</a>
@@ -42,7 +55,7 @@
 <article class="doc" lang="ru" data-lang="ru">
 <h1>Удаление аккаунта и данных</h1>
 <p class="meta">WaveDay · WaveSign Studio · <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
-<section class="deletion-tool" data-tool="ru"><h2>Удалить аккаунт через сайт</h2><p>Введите почту аккаунта. Мы отправим ссылку для подтверждения. После перехода понадобится ещё раз ввести тот же адрес и подтвердить удаление.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>Почта аккаунта WaveDay</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Получить ссылку</button></form><div data-delete-confirm hidden><p>Аккаунт и связанные данные WaveDay будут удалены. Действие необратимо. Данные на устройствах и резервная копия в вашем Google Drive могут остаться; удалите их самостоятельно. Подписку Google Play нужно отменить отдельно.</p><label><input type="checkbox" data-delete-agree> Я понимаю последствия и хочу удалить аккаунт</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Удалить аккаунт</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">Для работы формы нужны JavaScript и интернет.</p><p>Можно также <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">написать в поддержку</a>, например для удаления отдельных данных без удаления аккаунта.</p><p>Удалённые зашифрованные вложения очищаются при периодической уборке. Временная техническая отметка защищает удаление от старых сеансов; обезличенная диагностика может храниться до 14 месяцев.</p></section>
+<section class="deletion-tool" data-tool="ru"><h2>Удалить аккаунт через сайт</h2><p>Введите почту аккаунта. Мы отправим ссылку для подтверждения. После перехода понадобится ещё раз ввести тот же адрес и подтвердить удаление.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>Почта аккаунта WaveDay</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Получить ссылку</button></form><div data-delete-confirm hidden><p>Аккаунт и связанные данные WaveDay будут удалены. Действие необратимо. Данные на устройствах и резервная копия в вашем Google Drive могут остаться; удалите их самостоятельно. Подписку Google Play нужно отменить отдельно.</p><label><input type="checkbox" data-delete-agree> Я понимаю последствия и хочу удалить аккаунт</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Удалить аккаунт</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">Для работы формы нужны JavaScript и интернет.</p><p>Можно также <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">написать в поддержку</a>, например для удаления отдельных данных без удаления аккаунта.</p><p>Зашифрованные вложения удалённого аккаунта стираются не сразу, а при следующей плановой очистке. Обезличенная диагностика может храниться до 14 месяцев.</p></section>
 <section>
 <h2>1. Два разных действия</h2>
 <p><b>«Удалить аккаунт»</b> — удаляет аккаунт, профиль и связанные данные чата в WaveDay. Задачи, привычки и цели на этом телефоне остаются локально, пока вы сами их не удалите или не нажмёте «Сбросить все данные».</p>
@@ -94,7 +107,7 @@
 <article class="doc" lang="uk" data-lang="uk" hidden>
 <h1>Видалення акаунта та даних</h1>
 <p class="meta">WaveDay · WaveSign Studio · <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
-<section class="deletion-tool" data-tool="uk"><h2>Видалити акаунт через сайт</h2><p>Введіть пошту акаунта. Ми надішлемо посилання для підтвердження. Після переходу введіть ту саму адресу ще раз і підтвердьте видалення.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>Пошта акаунта WaveDay</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Отримати посилання</button></form><div data-delete-confirm hidden><p>Акаунт і пов’язані дані WaveDay буде видалено. Дію неможливо скасувати. Дані на пристроях і резервна копія у вашому Google Drive можуть залишитися; видаліть їх самостійно. Підписку Google Play потрібно скасувати окремо.</p><label><input type="checkbox" data-delete-agree> Я розумію наслідки й хочу видалити акаунт</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Видалити акаунт</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">Для роботи форми потрібні JavaScript та інтернет.</p><p>Ви також можете <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">написати в підтримку</a>, наприклад для видалення окремих даних без видалення акаунта.</p><p>Видалені зашифровані вкладення очищуються під час періодичного прибирання. Тимчасова технічна позначка захищає видалення від старих сеансів; знеособлена діагностика може зберігатися до 14 місяців.</p></section>
+<section class="deletion-tool" data-tool="uk"><h2>Видалити акаунт через сайт</h2><p>Введіть пошту акаунта. Ми надішлемо посилання для підтвердження. Після переходу введіть ту саму адресу ще раз і підтвердьте видалення.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>Пошта акаунта WaveDay</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Отримати посилання</button></form><div data-delete-confirm hidden><p>Акаунт і пов’язані дані WaveDay буде видалено. Дію неможливо скасувати. Дані на пристроях і резервна копія у вашому Google Drive можуть залишитися; видаліть їх самостійно. Підписку Google Play потрібно скасувати окремо.</p><label><input type="checkbox" data-delete-agree> Я розумію наслідки й хочу видалити акаунт</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Видалити акаунт</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">Для роботи форми потрібні JavaScript та інтернет.</p><p>Ви також можете <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">написати в підтримку</a>, наприклад для видалення окремих даних без видалення акаунта.</p><p>Зашифровані вкладення видаленого акаунта стираються не одразу, а під час наступного планового очищення. Знеособлена діагностика може зберігатися до 14 місяців.</p></section>
 <section>
 <h2>1. Дві різні дії</h2>
 <p><b>«Видалити акаунт»</b> — видаляє акаунт, профіль і пов’язані дані чату в WaveDay. Задачі, звички та цілі на цьому телефоні залишаються локально, доки ви самі їх не видалите або не натиснете «Скинути всі дані».</p>
@@ -143,7 +156,7 @@
 <article class="doc" lang="en" data-lang="en" hidden>
 <h1>Account and data deletion</h1>
 <p class="meta">WaveDay · WaveSign Studio · <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
-<section class="deletion-tool" data-tool="en"><h2>Delete your account on this website</h2><p>Enter your account email and we will send a verification link. After opening it, enter the same email again and confirm deletion.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>WaveDay account email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Send verification link</button></form><div data-delete-confirm hidden><p>Your account and associated WaveDay data will be deleted. This cannot be undone. Data on your devices and your personal Google Drive backup may remain; delete them yourself. Cancel your Google Play subscription separately.</p><label><input type="checkbox" data-delete-agree> I understand and want to delete my account</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Delete account</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">JavaScript and an internet connection are required for this form.</p><p>You may also <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">contact support</a>, for example to request deletion of selected data without deleting your account.</p><p>Deleted encrypted attachments are removed during periodic cleanup. A temporary technical marker protects deletion from old sessions; de-identified diagnostics may be retained for up to 14 months.</p></section>
+<section class="deletion-tool" data-tool="en"><h2>Delete your account on this website</h2><p>Enter your account email and we will send a verification link. After opening it, enter the same email again and confirm deletion.</p><form class="report-form" data-delete-form onsubmit="return false"><label class="report-form__field"><span>WaveDay account email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label><button class="report-form__submit" type="submit">Send verification link</button></form><div data-delete-confirm hidden><p>Your account and associated WaveDay data will be deleted. This cannot be undone. Data on your devices and your personal Google Drive backup may remain; delete them yourself. Cancel your Google Play subscription separately.</p><label><input type="checkbox" data-delete-agree> I understand and want to delete my account</label><div><button class="report-form__submit" type="button" data-delete-now disabled>Delete account</button></div></div><p class="report-form__hint" data-delete-status role="status" aria-live="polite">JavaScript and an internet connection are required for this form.</p><p>You may also <a href="mailto:wavesign.art@gmail.com?subject=WaveDay%20data%20deletion">contact support</a>, for example to request deletion of selected data without deleting your account.</p><p>Encrypted attachments of a deleted account are not erased at once but at the next scheduled cleanup. De-identified diagnostics may be kept for up to 14 months.</p></section>
 <section>
 <h2>1. Two different actions</h2>
 <p><b>Delete account</b> removes your WaveDay account, profile and chat data. Tasks, habits and goals stored only on this phone stay locally until you clear them or use <b>Reset all data</b>.</p>
@@ -190,37 +203,20 @@
 </section>
 </article>
 
-<nav class="docs" aria-label="Документы" lang="ru" data-lang="ru">
-  <a href="../privacy/">Политика конфиденциальности</a>
-  <a href="../terms/">Условия использования</a>
-  <a href="../delete-account/" aria-current="page">Удаление данных</a>
-  <a href="../support/">Поддержка</a>
-</nav>
-<nav class="docs" aria-label="Документи" lang="uk" data-lang="uk" hidden>
-  <a href="../privacy/">Політика конфіденційності</a>
-  <a href="../terms/">Умови використання</a>
-  <a href="../delete-account/" aria-current="page">Видалення даних</a>
-  <a href="../support/">Підтримка</a>
-</nav>
-<nav class="docs" aria-label="Documents" lang="en" data-lang="en" hidden>
-  <a href="../privacy/">Privacy Policy</a>
-  <a href="../terms/">Terms of Use</a>
-  <a href="../delete-account/" aria-current="page">Data deletion</a>
-  <a href="../support/">Support</a>
-</nav>
 </main>
 <footer class="foot">
-  <p class="foot__brand">WaveSign Studio · WaveDay</p>
-  <div class="foot__links">
-    <a href="../">Главная</a>
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-    <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
-  </div>
-  <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
-</footer>
+      <p class="foot__brand" data-i18n="footerDesc">Планер от WaveSign Studio</p>
+      <div class="foot__links">
+        <a href="../whats-new/" data-i18n="whatsNew">Что нового</a>
+        <a href="../privacy/" data-i18n="privacy">Политика конфиденциальности</a>
+        <a href="../terms/" data-i18n="terms">Условия</a>
+        <a href="../delete-account/" data-i18n="deleteAccount">Удаление данных</a>
+        <a href="../feedback/" data-i18n="footerFeedback">Ошибки и идеи</a>
+        <a href="../support/" data-i18n="navSupport">Поддержка</a>
+        <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
+      </div>
+      <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
+    </footer>
 </div>
 </div>
 <script>window.LEGAL_TITLES = {"ru":"Удаление аккаунта и данных — WaveDay","uk":"Видалення акаунта та даних — WaveDay","en":"Account and data deletion — WaveDay"};</script>

@@ -5,34 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Поддержка — WaveDay</title>
 <meta name="description" content="Вопросы о WaveDay: данные, чат, аккаунт, Android. Напишите в студию.">
-<meta name="theme-color" content="#150E20">
+<meta name="theme-color" content="#E8E5FD">
 <link rel="icon" type="image/png" href="../new_logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Pixelify+Sans:wght@400..700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Pixelify+Sans&amp;family=Playfair+Display:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
 <link rel="stylesheet" href="../css/legal.css">
 </head>
 <body>
 <div class="frame">
 <div class="card">
-<header class="bar bar--legal" id="siteBar">
-  <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
-  <nav class="bar__nav bar__nav--legal" aria-label="Documents">
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/" aria-current="page">Поддержка</a>
-  </nav>
-  <div class="bar__tools">
-    <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer" data-nav-site>Сайт</a>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
-  </div>
-</header>
+<header class="bar" id="siteBar">
+      <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
+      <nav class="bar__nav" data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" aria-current="page" data-i18n="navSupport">Поддержка</a>
+      </nav>
+      <div class="bar__tools">
+        <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer">wavesign.art</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menuLabel" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobileNav" hidden data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-nav-close data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-nav-close data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-nav-close data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-nav-close data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" aria-current="page" data-nav-close data-i18n="navSupport">Поддержка</a>
+      <a href="../whats-new/" data-nav-close data-i18n="whatsNew">Что нового</a>
+      <a href="../feedback/" data-nav-close data-i18n="footerFeedback">Ошибки и идеи</a>
+    </nav>
 <main class="legal-main">
 <a class="home" href="../" lang="ru" data-lang="ru">&larr; На главную</a>
 <a class="home" href="../" lang="uk" data-lang="uk" hidden>&larr; На головну</a>
@@ -45,27 +58,27 @@
 <div class="faq">
 <details open>
 <summary>Где хранятся задачи и привычки?</summary>
-<p>На устройстве. Если выполнен вход через Google, доступна синхронизация с помощью Google Drive.</p>
+<p>На телефоне. Копия появляется в вашем Google Drive, только если вы войдёте через Google и включите синхронизацию.</p>
 </details>
 <details>
 <summary>Как чаты защищены?</summary>
-<p>Весь текст шифруется на вашем устройстве и на устройстве собеседника. Сервер передаёт лишь зашифрованное сообщение, которое расшифровать возможно только на вашем устройстве и на устройстве собеседника. Без входа чат недоступен.</p>
+<p>Личные переписки, группы и звонки шифруются на телефоне, прочитать их можете только вы и собеседники. Сервер держит зашифрованное сообщение, пока его не получат, но не дольше 30 дней. Чат с командой WaveDay так не шифруется: его читает команда.</p>
 </details>
 <details>
 <summary>Можно без аккаунта?</summary>
-<p>Да, привычки, задачи, цели работают локально. Чат, синхронизация с Google Drive и Wavy AI — после входа через Google или почту, только при интернет-соединении.</p>
+<p>Да. Без входа работают планер, простой режим Вейви, игры, челленджи, дневник благодарности, сроки годности, карточки и меню. Для чатов с людьми, режима с ИИ и синхронизации войдите через Google или почту.</p>
 </details>
 <details>
 <summary>Есть на iPhone?</summary>
-<p>В данный момент приложение доступно исключительно на Android. Мы работаем над этим, ожидается в ближайшем будущем.</p>
+<p>Пока только Android.</p>
 </details>
 <details>
-<summary>Что умеет Wavy AI?</summary>
-<p>Разложить задачи, привычки, поставить напоминание. Ответы модели могут быть неточными. На бесплатном тарифе число запросов ограничено.</p>
+<summary>Что умеет Вейви?</summary>
+<p>Добавляет и меняет дела, привычки, цели и заметки по вашей фразе, понимает голос. В режиме с ИИ планирует и разбирает день или неделю: 5 сообщений в день бесплатно, 20 в Pro. Вейви может ошибаться.</p>
 </details>
 <details>
 <summary>Как удалить данные?</summary>
-<p>Аккаунт и данные на сервере: <b>Мой профиль → Иконка редактирования → «Удалить аккаунт»</b>. Подробно — на странице <a href="../delete-account/">удаления аккаунта и данных</a>. Только локально на устройстве: <b>Настройки → «Сбросить все данные»</b>. Без приложения — письмо на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
+<p>Аккаунт и данные на сервере: <b>Мой профиль → Редактировать → Аккаунт → «Удалить аккаунт»</b>. Подробно на странице <a href="../delete-account/">удаления аккаунта и данных</a>. Только этот телефон: <b>Настройки → «Сбросить все данные»</b>. Без приложения напишите на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </details>
 </div>
 <p><a class="mail" href="mailto:wavesign.art@gmail.com?subject=WaveDay">Написать в поддержку</a></p>
@@ -78,27 +91,27 @@
 <div class="faq">
 <details open>
 <summary>Де зберігаються задачі і звички?</summary>
-<p>На пристрої. Після входу через Google доступна синхронізація за допомогою Google Drive.</p>
+<p>На телефоні. Копія з’являється у вашому Google Drive, лише якщо ви увійдете через Google та ввімкнете синхронізацію.</p>
 </details>
 <details>
 <summary>Як захищені чати?</summary>
-<p>Увесь текст шифрується на вашому пристрої та на пристрої співрозмовника. Сервер передає лише зашифроване повідомлення, яке можна розшифрувати лише на вашому пристрої та на пристрої співрозмовника. Без входу чат недоступний.</p>
+<p>Особисте листування, групи й дзвінки шифруються на телефоні, прочитати їх можете лише ви та співрозмовники. Сервер тримає зашифроване повідомлення, доки його не отримають, але не довше 30 днів. Чат із командою WaveDay так не шифрується: його читає команда.</p>
 </details>
 <details>
 <summary>Можна без акаунта?</summary>
-<p>Так, звички, задачі та цілі працюють локально. Чат, синхронізація з Google Drive і Wavy AI — після входу через Google або пошту, лише за інтернет-з&apos;єднання.</p>
+<p>Так. Без входу працюють планер, простий режим Вейві, ігри, челенджі, щоденник вдячності, терміни придатності, картки та меню. Для чатів із людьми, режиму зі ШІ та синхронізації увійдіть через Google або пошту.</p>
 </details>
 <details>
 <summary>Є на iPhone?</summary>
-<p>Наразі застосунок доступний виключно на Android. Ми працюємо над цим, очікується найближчим часом.</p>
+<p>Поки лише Android.</p>
 </details>
 <details>
-<summary>Що вміє Wavy AI?</summary>
-<p>Розкласти задачі, звички, поставити нагадування. Відповіді моделі можуть бути неточними. На безкоштовному тарифі кількість запитів обмежена.</p>
+<summary>Що вміє Вейві?</summary>
+<p>Додає та змінює справи, звички, цілі й нотатки за вашою фразою, розуміє голос. У режимі зі ШІ планує та розбирає день чи тиждень: 5 повідомлень на день безплатно, 20 у Pro. Вейві може помилятися.</p>
 </details>
 <details>
 <summary>Як видалити дані?</summary>
-<p>Акаунт і дані на сервері: <b>Мій профіль → Іконка редагування → «Видалити акаунт»</b>. Деталі — на <a href="../delete-account/">сторінці видалення акаунта та даних</a>. Лише локально на пристрої: <b>Налаштування → «Скинути всі дані»</b>. Без додатку — лист на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
+<p>Акаунт і дані на сервері: <b>Мій профіль → Редагувати → Акаунт → «Видалити акаунт»</b>. Детально на сторінці <a href="../delete-account/">видалення акаунта та даних</a>. Лише цей телефон: <b>Налаштування → «Скинути всі дані»</b>. Без застосунку напишіть на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </details>
 </div>
 <p><a class="mail" href="mailto:wavesign.art@gmail.com?subject=WaveDay">Написати в підтримку</a></p>
@@ -111,67 +124,46 @@
 <div class="faq">
 <details open>
 <summary>Where do tasks and habits live?</summary>
-<p>On your device. After signing in with Google, sync via Google Drive is available.</p>
+<p>On your phone. A copy goes to your Google Drive only if you sign in with Google and turn on sync.</p>
 </details>
 <details>
 <summary>How are chats protected?</summary>
-<p>All message text is encrypted on your device and on your contact&apos;s device. The server only relays encrypted messages that can be decrypted on your device and on your contact&apos;s device. Chat is unavailable without sign-in.</p>
+<p>Private chats, groups and calls are encrypted on your phone: only you and the people in them can read or hear them. The server keeps the encrypted message until it is delivered, for 30 days at most. The chat with the WaveDay team is not encrypted this way: the team reads it.</p>
 </details>
 <details>
 <summary>Can I skip an account?</summary>
-<p>Yes, habits, tasks and goals work locally. Chat, Google Drive sync and Wavy AI require Google or email sign-in and an internet connection.</p>
+<p>Yes. Without signing in you get the planner, Wavy’s simple mode, games, challenges, the gratitude diary, expiry dates, flashcards and the menu. Sign in with Google or email for chats with people, AI mode and sync.</p>
 </details>
 <details>
 <summary>Available on iPhone?</summary>
-<p>Right now the app is available on Android only. We are working on it and expect it in the near future.</p>
+<p>Android only for now.</p>
 </details>
 <details>
-<summary>What can Wavy AI do?</summary>
-<p>Lay out tasks and habits, set reminders. Model answers can be inaccurate. The free plan limits how many requests you can make.</p>
+<summary>What can Wavy do?</summary>
+<p>Adds and changes tasks, habits, goals and notes from a sentence, and takes voice. In AI mode he plans and reviews your day or week: 5 messages a day free, 20 in Pro. Wavy can be wrong.</p>
 </details>
 <details>
 <summary>How do I delete data?</summary>
-<p>Account and server data: <b>My profile → Edit icon → Delete account</b>. Details: <a href="../delete-account/">account and data deletion</a>. On this device only: <b>Settings → Reset all data</b>. Without the app: email <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
+<p>Account and server data: <b>My profile → Edit → Account → Delete account</b>. Details: <a href="../delete-account/">account and data deletion</a>. This phone only: <b>Settings → Reset all data</b>. Without the app, email <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </details>
 </div>
 <p><a class="mail" href="mailto:wavesign.art@gmail.com?subject=WaveDay">Email support</a></p>
 </article>
 
-<nav class="docs" aria-label="Документы" lang="ru" data-lang="ru">
-  <a href="../privacy/">Политика конфиденциальности</a>
-  <a href="../terms/">Условия использования</a>
-  <a href="../delete-account/">Удаление данных</a>
-  <a href="../feedback/">Ошибки и идеи</a>
-  <a href="../support/" aria-current="page">Поддержка</a>
-</nav>
-<nav class="docs" aria-label="Документи" lang="uk" data-lang="uk" hidden>
-  <a href="../privacy/">Політика конфіденційності</a>
-  <a href="../terms/">Умови використання</a>
-  <a href="../delete-account/">Видалення даних</a>
-  <a href="../feedback/">Помилки та ідеї</a>
-  <a href="../support/" aria-current="page">Підтримка</a>
-</nav>
-<nav class="docs" aria-label="Documents" lang="en" data-lang="en" hidden>
-  <a href="../privacy/">Privacy Policy</a>
-  <a href="../terms/">Terms of Use</a>
-  <a href="../delete-account/">Data deletion</a>
-  <a href="../feedback/">Bugs and ideas</a>
-  <a href="../support/" aria-current="page">Support</a>
-</nav>
 </main>
 <footer class="foot">
-  <p class="foot__brand">WaveSign Studio · WaveDay</p>
-  <div class="foot__links">
-    <a href="../">Главная</a>
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-  <a href="../delete-account/">Удаление данных</a>
-  <a href="../feedback/">Ошибки и идеи</a>
-  <a href="../support/">Поддержка</a>
-    <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
-  </div>
-  <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
-</footer>
+      <p class="foot__brand" data-i18n="footerDesc">Планер от WaveSign Studio</p>
+      <div class="foot__links">
+        <a href="../whats-new/" data-i18n="whatsNew">Что нового</a>
+        <a href="../privacy/" data-i18n="privacy">Политика конфиденциальности</a>
+        <a href="../terms/" data-i18n="terms">Условия</a>
+        <a href="../delete-account/" data-i18n="deleteAccount">Удаление данных</a>
+        <a href="../feedback/" data-i18n="footerFeedback">Ошибки и идеи</a>
+        <a href="../support/" data-i18n="navSupport">Поддержка</a>
+        <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
+      </div>
+      <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
+    </footer>
 </div>
 </div>
 <script>window.LEGAL_TITLES = {"ru":"Поддержка — WaveDay","uk":"Підтримка — WaveDay","en":"Support — WaveDay"};</script>

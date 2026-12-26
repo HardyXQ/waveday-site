@@ -3,8 +3,8 @@
   "short_name": "WaveDay",
   "start_url": ".",
   "display": "browser",
-  "background_color": "#150E20",
-  "theme_color": "#150E20",
+  "background_color": "#E8E5FD",
+  "theme_color": "#E8E5FD",
   "icons": [
     { "src": "new_logo.png", "sizes": "300x300", "type": "image/png" }
   ]

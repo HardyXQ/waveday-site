@@ -5,34 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Условия использования — WaveDay</title>
 <meta name="description" content="Правила пользования приложением WaveDay и этим сайтом.">
-<meta name="theme-color" content="#150E20">
+<meta name="theme-color" content="#E8E5FD">
 <link rel="icon" type="image/png" href="../new_logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Pixelify+Sans:wght@400..700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Pixelify+Sans&amp;family=Playfair+Display:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
 <link rel="stylesheet" href="../css/legal.css">
 </head>
 <body>
 <div class="frame">
 <div class="card">
-<header class="bar bar--legal" id="siteBar">
-  <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
-  <nav class="bar__nav bar__nav--legal" aria-label="Documents">
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/" aria-current="page">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-  </nav>
-  <div class="bar__tools">
-    <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer" data-nav-site>Сайт</a>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
-  </div>
-</header>
+<header class="bar" id="siteBar">
+      <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
+      <nav class="bar__nav" data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-i18n="navSupport">Поддержка</a>
+      </nav>
+      <div class="bar__tools">
+        <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer">wavesign.art</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menuLabel" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobileNav" hidden data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-nav-close data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-nav-close data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-nav-close data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-nav-close data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-nav-close data-i18n="navSupport">Поддержка</a>
+      <a href="../whats-new/" data-nav-close data-i18n="whatsNew">Что нового</a>
+      <a href="../feedback/" data-nav-close data-i18n="footerFeedback">Ошибки и идеи</a>
+    </nav>
 <main class="legal-main">
 <a class="home" href="../" lang="ru" data-lang="ru">&larr; На главную</a>
 <a class="home" href="../" lang="uk" data-lang="uk" hidden>&larr; На головну</a>
@@ -46,7 +59,7 @@
 <section><h2>3. Аккаунт</h2><p>Вы отвечаете за доступ к аккаунту и за действия под ним. Один человек — один аккаунт. Без входа записи живут на устройстве; чат и синхронизация требуют входа.</p></section>
 <section><h2>4. Правила</h2><p>Запрещено: спам и навязчивые заявки; оскорбления, угрозы, преследование; незаконные материалы; выдача себя за другого; взлом, обход тарифа, поломка сервиса; автоматические массовые действия. Нарушение может привести к блокировке без возврата средств.</p></section>
 <section><h2>5. Ваш контент</h2><p>Задачи, заметки и сообщения остаются вашими. Вы даёте нам право хранить и передавать их только чтобы приложение работало — в том числе доставить закрытое сообщение собеседнику. Вы отвечаете за то, что имеете право это размещать.</p></section>
-<section><h2>6. Чат</h2><p>Переписка шифруется на устройстве. Мы не читаем текст. Служебные данные доставки на сервере нужны, чтобы письмо дошло. Шифрование не отменяет правила поведения.</p></section>
+<section><h2>6. Чат</h2><p>Переписка шифруется на устройстве. Мы не читаем личную переписку и группы. Чат с командой WaveDay так не шифруется, его читает команда. Служебные данные доставки на сервере нужны, чтобы письмо дошло. Шифрование не отменяет правила поведения.</p></section>
 <section><h2>7. Wavy</h2><p>Ответы ассистента строит языковая модель. Они могут быть неточными. Не опирайтесь на них в вопросах здоровья, права, финансов и безопасности. Число запросов ограничено тарифом. Текст запроса уходит в облако Google.</p></section>
 <section><h2>8. Подписка</h2><p>Платные тарифы оформляются через Google Play и продлеваются, пока вы не отмените их в магазине. Возвраты — по правилам Google Play. Состав тарифов можем менять, предупредив заранее.</p></section>
 <section><h2>9. Доступность</h2><p>Сервис «как есть». Не обещаем бесперебойную работу и сохранность данных при сбое. Для важного включите синхронизацию.</p></section>
@@ -63,7 +76,7 @@
 <section><h2>3. Акаунт</h2><p>Ви відповідаєте за доступ до акаунта і за дії під ним. Одна людина — один акаунт. Без входу записи живуть на пристрої; чат і синхронізація потребують входу.</p></section>
 <section><h2>4. Правила</h2><p>Заборонено: спам і нав’язливі заявки; образи, погрози, переслідування; незаконні матеріали; видавання себе за іншого; злам, обхід тарифу, поломка сервісу; автоматичні масові дії. Порушення може призвести до блокування без повернення коштів.</p></section>
 <section><h2>5. Ваш контент</h2><p>Задачі, нотатки й повідомлення лишаються вашими. Ви даєте нам право зберігати й передавати їх лише щоб додаток працював. Ви відповідаєте за те, що маєте право це розміщувати.</p></section>
-<section><h2>6. Чат</h2><p>Листування шифрується на пристрої. Ми не читаємо текст. Службові дані доставки на сервері потрібні, щоб лист дійшов.</p></section>
+<section><h2>6. Чат</h2><p>Листування шифрується на пристрої. Ми не читаємо особисте листування та групи. Чат із командою WaveDay так не шифрується, його читає команда. Службові дані доставки на сервері потрібні, щоб лист дійшов.</p></section>
 <section><h2>7. Wavy</h2><p>Відповіді асистента будує мовна модель. Вони можуть бути неточними. Не спирайтеся на них у питаннях здоров’я, права, фінансів і безпеки. Текст запиту йде в хмару Google.</p></section>
 <section><h2>8. Підписка</h2><p>Платні тарифи оформлюються через Google Play і подовжуються, поки ви не скасуєте їх у магазині. Повернення — за правилами Google Play.</p></section>
 <section><h2>9. Доступність</h2><p>Сервіс «як є». Не обіцяємо безперебійну роботу і збереження даних при збої. Для важливого увімкніть синхронізацію.</p></section>
@@ -80,7 +93,7 @@
 <section><h2>3. Account</h2><p>You are responsible for access to your account and for what happens under it. One person, one account. Without sign-in, records stay on the device; chat and sync need sign-in.</p></section>
 <section><h2>4. Acceptable use</h2><p>You may not: spam or send unwanted requests; insult, threaten or harass; post unlawful material; impersonate someone; break in, bypass a plan or disrupt the service; use automation for bulk actions. A breach may lead to a block without refund.</p></section>
 <section><h2>5. Your content</h2><p>Tasks, notes and messages remain yours. You grant us a limited right to store and transmit them solely to run the app — including delivering a sealed message. You must have the right to post what you post.</p></section>
-<section><h2>6. Chat</h2><p>Chat is encrypted on the device. We do not read the text. Delivery metadata on the server is there so a message can arrive. Encryption does not waive the conduct rules.</p></section>
+<section><h2>6. Chat</h2><p>Chat is encrypted on the device. We do not read private chats or groups. The chat with the WaveDay team is not encrypted this way: the team reads it. Delivery metadata on the server is there so a message can arrive. Encryption does not waive the conduct rules.</p></section>
 <section><h2>7. Wavy</h2><p>Assistant replies come from a language model and can be wrong. Do not rely on them for health, legal, financial or safety decisions. Request volume is limited by your plan. Request text goes to Google Cloud.</p></section>
 <section><h2>8. Subscriptions</h2><p>Paid plans are sold through Google Play and renew until you cancel in the store. Refunds follow Google Play rules. We may change what a plan includes, with notice.</p></section>
 <section><h2>9. Availability</h2><p>The service is provided “as is”. We do not promise uninterrupted operation or that data survives a failure. Turn on sync for anything important.</p></section>
@@ -89,37 +102,20 @@
 <section><h2>12. Changes</h2><p>These terms may change. The current version lives on this page. Material in-app changes need a new consent.</p></section>
 </article>
 
-<nav class="docs" aria-label="Документы" lang="ru" data-lang="ru">
-  <a href="../privacy/">Политика конфиденциальности</a>
-  <a href="../terms/" aria-current="page">Условия использования</a>
-  <a href="../delete-account/">Удаление данных</a>
-  <a href="../support/">Поддержка</a>
-</nav>
-<nav class="docs" aria-label="Документи" lang="uk" data-lang="uk" hidden>
-  <a href="../privacy/">Політика конфіденційності</a>
-  <a href="../terms/" aria-current="page">Умови використання</a>
-  <a href="../delete-account/">Видалення даних</a>
-  <a href="../support/">Підтримка</a>
-</nav>
-<nav class="docs" aria-label="Documents" lang="en" data-lang="en" hidden>
-  <a href="../privacy/">Privacy Policy</a>
-  <a href="../terms/" aria-current="page">Terms of Use</a>
-  <a href="../delete-account/">Data deletion</a>
-  <a href="../support/">Support</a>
-</nav>
 </main>
 <footer class="foot">
-  <p class="foot__brand">WaveSign Studio · WaveDay</p>
-  <div class="foot__links">
-    <a href="../">Главная</a>
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-    <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
-  </div>
-  <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
-</footer>
+      <p class="foot__brand" data-i18n="footerDesc">Планер от WaveSign Studio</p>
+      <div class="foot__links">
+        <a href="../whats-new/" data-i18n="whatsNew">Что нового</a>
+        <a href="../privacy/" data-i18n="privacy">Политика конфиденциальности</a>
+        <a href="../terms/" data-i18n="terms">Условия</a>
+        <a href="../delete-account/" data-i18n="deleteAccount">Удаление данных</a>
+        <a href="../feedback/" data-i18n="footerFeedback">Ошибки и идеи</a>
+        <a href="../support/" data-i18n="navSupport">Поддержка</a>
+        <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
+      </div>
+      <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
+    </footer>
 </div>
 </div>
 <script>window.LEGAL_TITLES = {"ru":"Условия использования — WaveDay","uk":"Умови використання — WaveDay","en":"Terms of Use — WaveDay"};</script>

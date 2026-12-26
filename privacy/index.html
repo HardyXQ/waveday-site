@@ -5,38 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Политика конфиденциальности — WaveDay</title>
 <meta name="description" content="Какие данные обрабатывают приложение WaveDay и этот сайт, зачем и как ими управлять.">
-<meta name="theme-color" content="#150E20">
+<meta name="theme-color" content="#E8E5FD">
 <link rel="icon" type="image/png" href="../new_logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Pixelify+Sans:wght@400..700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Pixelify+Sans&amp;family=Playfair+Display:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/site.css">
 <link rel="stylesheet" href="../css/legal.css">
 </head>
 <body>
 <div class="frame">
 <div class="card">
-<header class="bar bar--legal" id="siteBar">
-  <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
-  <nav class="bar__nav bar__nav--legal" aria-label="Documents">
-    <a href="../privacy/" aria-current="page">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-  </nav>
-  <div class="bar__tools">
-    <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer" data-nav-site>Сайт</a>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
-      <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
-      <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
-      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
-    </div>
-  </div>
-</header>
+<header class="bar" id="siteBar">
+      <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
+      <nav class="bar__nav" data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-i18n="navSupport">Поддержка</a>
+      </nav>
+      <div class="bar__tools">
+        <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer">wavesign.art</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+          <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+          <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menuLabel" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobileNav" hidden data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-nav-close data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-nav-close data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-nav-close data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-nav-close data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-nav-close data-i18n="navSupport">Поддержка</a>
+      <a href="../whats-new/" data-nav-close data-i18n="whatsNew">Что нового</a>
+      <a href="../feedback/" data-nav-close data-i18n="footerFeedback">Ошибки и идеи</a>
+    </nav>
 <main class="legal-main">
 <a class="home" href="../" lang="ru" data-lang="ru">&larr; На главную</a>
 <a class="home" href="../" lang="en" data-lang="en" hidden>&larr; Back to home</a>
@@ -57,7 +70,7 @@
 <p>Это приложение WaveDay. Документ объясняет, какие данные приложение собирает, зачем и что вы можете с ними сделать.</p>
 </section>
 <section>
-<h2>1. КАКИЕ ДАННЫЕ МЫ ОБРАБАТЫВАЕМ</h2>
+<h2>1. Какие данные мы обрабатываем</h2>
 <p><b>1.1. Данные аккаунта.</b> Если вы входите через Google или по почте, мы получаем идентификатор пользователя, адрес электронной почты, имя и фотографию профиля, если они есть в вашем аккаунте. Без входа приложение работает, но чаты и синхронизация недоступны.</p>
 <p><b>1.2. Публичный профиль.</b> Ваш @username, имя и фотография видны другим пользователям приложения — по ним вас находят в чатах. Там же хранятся статус «в сети» и время последнего посещения. Показ статуса можно отключить в настройках приватности. Если вы публикуете цели или записи в профиле, они видны всем и хранятся на нашем сервере, пока вы их не уберёте.</p>
 <p><b>1.3. Ваши записи.</b> Задачи, привычки, цели, заметки, запланированный отдых, отметки о выполнении, настроение, время сна, дневник благодарности, меню, сроки годности и карточки для запоминания по умолчанию хранятся только на вашем устройстве. Если вы включите синхронизацию, копия попадёт в ваш личный Google Drive — в служебную папку приложения, доступную только вам.</p>
@@ -73,34 +86,34 @@
 <p><b>1.13. Звонки.</b> Разговор шифруется на ваших телефонах, услышать его можете только вы и собеседник; записей мы не делаем. Если телефоны не могут соединиться напрямую или вы включили «Скрывать мой IP в звонках», зашифрованный поток идёт через наш сервер-посредник: он видит сетевые адреса и объём данных, но не содержание, и не хранит их. При прямом соединении собеседник технически может узнать IP-адрес вашего устройства. Кто, кому и когда звонил, хранится только в переписке на ваших телефонах.</p>
 </section>
 <section>
-<h2>2. ЗАЧЕМ</h2>
+<h2>2. Зачем</h2>
 <p>Данные аккаунта и профиля — чтобы вы могли войти и чтобы вас находили другие люди. Записи и переписка — чтобы приложение выполняло свою задачу. Диагностика — чтобы понимать, какими функциями пользуются, а какие непонятны, и чинить сбои. Покупки — чтобы открыть оплаченные возможности.</p>
 </section>
 <section>
-<h2>3. КОМУ ПЕРЕДАЁМ</h2>
+<h2>3. Кому передаём</h2>
 <p>Google Firebase — вход, база данных, уведомления, серверные функции. Google Cloud — обработка запросов к ассистенту. Google Drive — только если вы включили синхронизацию, и только в вашу личную папку. App Store и Google Play — проверка подписки.</p>
 <p>Мы не продаём ваши данные и не передаём их рекламодателям.</p>
 </section>
 <section>
-<h2>4. СКОЛЬКО ХРАНИМ</h2>
+<h2>4. Сколько храним</h2>
 <p>Записи и переписка — пока вы не удалите их или аккаунт. Пять последних удалённых вами дел, привычек, целей и заметок ещё лежат на этом телефоне в «Недавно удалённое» (их можно вернуть или очистить; на сервер и в резервную копию они не попадают). Диагностические события — не более 14 месяцев. После удаления аккаунта данные профиля, чатов и заявок удаляются; обезличенная диагностика может сохраниться, поскольку не связана с личностью. Резервная копия в Google Drive удаляется приложением, если Google-сессия ещё действительна; оставшуюся копию можно удалить в настройках Google Drive.</p>
 </section>
 <section>
-<h2>5. ВАШИ ПРАВА</h2>
+<h2>5. Ваши права</h2>
 <p>Вы можете в любой момент: отключить сбор диагностики в настройках; отключить синхронизацию; скрыть статус «в сети»; удалить отдельные записи и чаты; удалить аккаунт со всеми данными на наших серверах командой «Удалить аккаунт» (Настройки → Аккаунт); «Сбросить все данные» стирает только данные на этом телефоне. Аккаунт, которым не пользуются дольше выбранного вами срока (по умолчанию 4 месяца, от 1 до 12), удаляется автоматически вместе с данными на сервере. Для запроса копии данных или иных вопросов напишите на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. ДЕТИ</h2>
+<h2>6. Дети</h2>
 <p>Приложение не предназначено для лиц младше 13 лет. Мы сознательно не собираем их данные.</p>
 </section>
 <section>
-<h2>7. ИЗМЕНЕНИЯ</h2>
+<h2>7. Изменения</h2>
 <p>При существенных изменениях мы покажем этот документ повторно и попросим согласие заново.</p>
 <p>Контакт: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>Что обрабатывает сайт</h2>
-<p>Сайт не использует аналитику и рекламные пиксели. Браузер передаёт хостингу технические данные запроса (IP, тип устройства, адрес страницы). В cookie и localStorage сохраняется только выбранный язык. Это функциональные данные, без них сайт не запоминает язык. Шрифты сайта загружаются из Google Fonts (Google видит IP). Язык хранится, пока вы не очистите cookie.</p>
+<p>Сайт не использует аналитику и рекламные пиксели. Браузер передаёт хостингу технические данные запроса (IP, тип устройства, адрес страницы). В cookie и localStorage сохраняются только выбранный язык и отметка, что вы закрыли плашку о cookie. Это функциональные данные, без них сайт не запоминает язык. Шрифты сайта загружаются из Google Fonts (Google видит IP). Язык хранится, пока вы не очистите cookie.</p>
 </section>
 </article>
 
@@ -115,7 +128,7 @@
 <p>This is the WaveDay app. This document explains what the app collects, why, and what you can do about it.</p>
 </section>
 <section>
-<h2>1. WHAT WE PROCESS</h2>
+<h2>1. What we process</h2>
 <p><b>1.1. Account data.</b> If you sign in with Google or by email, we receive your user id, email address, name and profile picture where available. The app works without signing in, but chats and sync are unavailable.</p>
 <p><b>1.2. Public profile.</b> Your @username, name and picture are visible to other users — that is how people find you in chats. Online status and last-seen time are stored alongside them. Showing your status can be turned off in privacy settings. If you publish goals or posts on your profile, everyone can see them and they are stored on our server until you remove them.</p>
 <p><b>1.3. Your records.</b> Tasks, habits, goals, notes, planned rest, completion history, mood, sleep hours, the gratitude diary, the menu, expiry dates and flashcards are stored on your device by default. If you enable sync, a copy goes to your own Google Drive, into an app folder only you can access.</p>
@@ -131,34 +144,34 @@
 <p><b>1.13. Calls.</b> A conversation is encrypted on your phones, and only you and the other person can hear it; we make no recordings. If the phones cannot connect directly, or you turned on “Hide my IP in calls”, the encrypted stream goes through our relay server: it sees network addresses and the amount of data, not the content, and does not keep them. In a direct connection the other person could technically learn the IP address of your device. Who called whom and when is kept only in the conversation on your phones.</p>
 </section>
 <section>
-<h2>2. WHY</h2>
+<h2>2. Why</h2>
 <p>Account and profile data so you can sign in and be found by other people. Records and messages so the app can do its job. Diagnostics so we can see which features are used and which are confusing, and fix failures. Purchases so paid features unlock.</p>
 </section>
 <section>
-<h2>3. WHO WE SHARE WITH</h2>
+<h2>3. Who we share with</h2>
 <p>Google Firebase — authentication, database, notifications, server functions. Google Cloud — assistant request processing. Google Drive — only if you enabled sync, and only into your own folder. App Store and Google Play — subscription validation.</p>
 <p>We do not sell your data and do not share it with advertisers.</p>
 </section>
 <section>
-<h2>4. RETENTION</h2>
+<h2>4. Retention</h2>
 <p>Records and messages until you delete them or your account. The last five tasks, habits, goals and notes you deleted stay on this phone in «Recently deleted» (you can bring them back or clear them; they never reach the server or the backup). Diagnostic events no longer than 14 months. When an account is deleted, profile, chat and request data are removed; de-identified diagnostics may remain, as they are not linked to a person. The app removes its Google Drive backup while the Google session remains valid; any remaining copy can be removed in Google Drive settings.</p>
 </section>
 <section>
-<h2>5. YOUR RIGHTS</h2>
+<h2>5. Your rights</h2>
 <p>At any time you can: turn diagnostics off in settings; turn sync off; hide your online status; delete individual records and chats; delete your account with the data on our servers with "Delete account" (Settings → Account; the button is labelled in the app's language); "Reset all data" erases only the data on this phone. An account that has not been used for longer than the time you chose (4 months by default, from 1 to 12) is deleted automatically with its data on the server. For a copy of your data or any other question, write to <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. CHILDREN</h2>
+<h2>6. Children</h2>
 <p>The app is not intended for anyone under 13. We do not knowingly collect their data.</p>
 </section>
 <section>
-<h2>7. CHANGES</h2>
+<h2>7. Changes</h2>
 <p>If we change this document substantively, we will show it again and ask for your consent.</p>
 <p>Contact: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>What the site processes</h2>
-<p>The site has no analytics and no advertising pixels. Your browser sends the host technical request data (IP, device type, page URL). A cookie and localStorage keep only the chosen language. These are functional: without them the site cannot remember language. Site typefaces load from Google Fonts (Google can see your IP). The language is kept until you clear cookies.</p>
+<p>The site has no analytics and no advertising pixels. Your browser sends the host technical request data (IP, device type, page URL). A cookie and localStorage keep only the chosen language and the fact that you closed the cookie notice. These are functional: without them the site cannot remember language. Site typefaces load from Google Fonts (Google can see your IP). The language is kept until you clear cookies.</p>
 </section>
 </article>
 
@@ -173,7 +186,7 @@
 <p>Це додаток WaveDay. У цьому документі пояснюється, які дані збирає додаток, з якою метою та що ви можете з ними робити.</p>
 </section>
 <section>
-<h2>1. ЯКІ ДАНІ МИ ОБРОБЛЯЄМО</h2>
+<h2>1. Які дані ми обробляємо</h2>
 <p><b>1.1. Дані облікового запису.</b> Якщо ви входите через Google або електронну пошту, ми отримуємо ідентифікатор користувача, адресу електронної пошти, ім’я та фотографію профілю, якщо вони є у вашому обліковому записі. Без входу додаток працює, але чати та синхронізація недоступні.</p>
 <p><b>1.2. Публічний профіль.</b> Ваш @username, ім’я та фотографія видимі іншим користувачам додатка — за ними вас знаходять у чатах. Там також зберігаються статус «у мережі» та час останнього відвідування. Показ статусу можна вимкнути в налаштуваннях конфіденційності. Якщо ви публікуєте цілі або записи у профілі, вони видимі для всіх і зберігаються на нашому сервері, доки ви їх не видалите.</p>
 <p><b>1.3. Ваші записи.</b> Завдання, звички, цілі, нотатки, запланований відпочинок, позначки про виконання, настрій, час сну, щоденник вдячності, меню, терміни придатності та картки для запам’ятовування за замовчуванням зберігаються лише на вашому пристрої. Якщо ви увімкнете синхронізацію, копія потрапить на ваш особистий Google-диск — у службову папку додатка, доступну лише вам.</p>
@@ -189,34 +202,34 @@
 <p><b>1.13. Дзвінки.</b> Розмова шифрується на ваших телефонах, почути її можете лише ви та співрозмовник; записів ми не робимо. Якщо телефони не можуть з’єднатися напряму або ви увімкнули «Приховувати мій IP у дзвінках», зашифрований потік іде через наш сервер-посередник: він бачить мережеві адреси та обсяг даних, але не зміст, і не зберігає їх. За прямого з’єднання співрозмовник технічно може дізнатися IP-адресу вашого пристрою. Хто, кому й коли дзвонив, зберігається лише в листуванні на ваших телефонах.</p>
 </section>
 <section>
-<h2>2. НАВІЩО</h2>
+<h2>2. Навіщо</h2>
 <p>Дані облікового запису та профілю — щоб ви могли увійти в систему та щоб вас могли знайти інші користувачі. Записи та листування — щоб додаток виконував своє призначення. Діагностика — щоб розуміти, якими функціями користуються, а які є незрозумілими, та усувати збої. Покупки — щоб розблокувати платні можливості.</p>
 </section>
 <section>
-<h2>3. КОМУ МИ ПЕРЕДАЄМО</h2>
+<h2>3. Кому ми передаємо</h2>
 <p>Google Firebase — вхід, база даних, сповіщення, серверні функції. Google Cloud — обробка запитів до асистента. Google Drive — лише якщо ви увімкнули синхронізацію, і лише у вашу особисту папку. App Store та Google Play — перевірка передплати.</p>
 <p>Ми не продаємо ваші дані та не передаємо їх рекламодавцям.</p>
 </section>
 <section>
-<h2>4. СКІЛЬКИ ЧАСУ МИ ЗБЕРІГАЄМО ДАНІ</h2>
+<h2>4. Скільки часу ми зберігаємо дані</h2>
 <p>Записи та листування — доти, доки ви не видалите їх або свій обліковий запис. П’ять останніх видалених вами справ, звичок, цілей та нотаток ще зберігаються на цьому телефоні в розділі «Нещодавно видалені» (їх можна повернути або очистити; на сервер та в резервну копію вони не потрапляють). Діагностичні події — не більше 14 місяців. Після видалення облікового запису дані профілю, чатів та заявок видаляються; знеособлена діагностика може зберегтися, оскільки не пов’язана з особою. Резервна копія в Google Drive видаляється додатком, якщо сесія Google ще дійсна; копію, що залишилася, можна видалити в налаштуваннях Google Drive.</p>
 </section>
 <section>
-<h2>5. ВАШІ ПРАВА</h2>
+<h2>5. Ваші права</h2>
 <p>Ви можете в будь-який момент: вимкнути збір діагностичних даних у налаштуваннях; вимкнути синхронізацію; приховати статус «у мережі»; видалити окремі записи та чати; видалити обліковий запис із усіма даними на наших серверах за допомогою команди «Видалити обліковий запис» (Налаштування → Обліковий запис); «Скинути всі дані» видаляє лише дані на цьому телефоні. Обліковий запис, яким не користуються довше, ніж обраний вами термін (за замовчуванням 4 місяці, від 1 до 12), видаляється автоматично разом із даними на сервері. Щоб отримати копію даних або з інших питань, напишіть на <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. ДІТИ</h2>
+<h2>6. Діти</h2>
 <p>Додаток не призначений для осіб віком до 13 років. Ми свідомо не збираємо їхні дані.</p>
 </section>
 <section>
-<h2>7. ЗМІНИ</h2>
+<h2>7. Зміни</h2>
 <p>У разі істотних змін ми знову покажемо цей документ і попросимо надати згоду ще раз.</p>
 <p>Контакт: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>Що обробляє сайт</h2>
-<p>Сайт не використовує аналітику й рекламні пікселі. Браузер передає хостингу технічні дані запиту (IP, тип пристрою, адресу сторінки). У cookie та localStorage зберігається лише обрана мова. Шрифти сайту завантажуються з Google Fonts (Google бачить IP). Мова зберігається, поки ви не очистите cookie.</p>
+<p>Сайт не використовує аналітику й рекламні пікселі. Браузер передає хостингу технічні дані запиту (IP, тип пристрою, адресу сторінки). У cookie та localStorage зберігаються лише обрана мова та позначка, що ви закрили повідомлення про cookie. Шрифти сайту завантажуються з Google Fonts (Google бачить IP). Мова зберігається, поки ви не очистите cookie.</p>
 </section>
 </article>
 
@@ -231,7 +244,7 @@
 <p>Esta es la aplicación WaveDay. En este documento se explica qué datos recopila la aplicación, por qué lo hace y qué puede hacer usted al respecto.</p>
 </section>
 <section>
-<h2>1. QUÉ DATOS TRATAMOS</h2>
+<h2>1. Qué datos tratamos</h2>
 <p><b>1.1. Datos de la cuenta.</b> Si inicia sesión con Google o mediante correo electrónico, recibimos su ID de usuario, dirección de correo electrónico, nombre y foto de perfil, si está disponible. La aplicación funciona sin necesidad de iniciar sesión, pero los chats y la sincronización no estarán disponibles.</p>
 <p><b>1.2. Perfil público.</b> Su @nombre de usuario, nombre y foto son visibles para los demás usuarios; así es como le encuentran en los chats. Junto a ellos se almacenan su estado de conexión y la hora en que se le vio por última vez. Puede desactivar la visualización de su estado en la configuración de privacidad. Si publica objetivos o entradas en su perfil, todo el mundo podrá verlos y permanecerán almacenados en nuestro servidor hasta que usted los elimine.</p>
 <p><b>1.3. Sus registros.</b> Las tareas, los hábitos, los objetivos, las notas, el descanso programado, el historial de tareas completadas, el estado de ánimo, las horas de sueño, el diario de gratitud, el menú, las fechas de caducidad y las tarjetas de memoria se almacenan en su dispositivo de forma predeterminada. Si activa la sincronización, se guarda una copia en su propio Google Drive, en una carpeta de la aplicación a la que solo usted tiene acceso.</p>
@@ -247,34 +260,34 @@
 <p><b>1.13. Llamadas.</b> La conversación se cifra en sus teléfonos y solo usted y la otra persona pueden oírla; no hacemos grabaciones. Si los teléfonos no pueden conectarse directamente, o si activó «Ocultar mi IP en las llamadas», el flujo cifrado pasa por nuestro servidor intermediario: ve las direcciones de red y la cantidad de datos, no el contenido, y no los conserva. En una conexión directa, la otra persona podría técnicamente conocer la dirección IP de su dispositivo. Quién llamó a quién y cuándo solo se guarda en la conversación en sus teléfonos.</p>
 </section>
 <section>
-<h2>2. POR QUÉ</h2>
+<h2>2. Por qué</h2>
 <p>Datos de la cuenta y del perfil para que pueda iniciar sesión y que otras personas puedan encontrarle. Registros y mensajes para que la aplicación pueda funcionar correctamente. Datos de diagnóstico para que podamos identificar qué funciones se utilizan y cuáles resultan confusas, así como para solucionar los fallos. Compras para desbloquear las funciones de pago.</p>
 </section>
 <section>
-<h2>3. CON QUIÉN COMPARTIMOS LA INFORMACIÓN</h2>
+<h2>3. Con quién compartimos la información</h2>
 <p>Google Firebase: autenticación, base de datos, notificaciones y funciones de servidor. Google Cloud: procesamiento de solicitudes del asistente. Google Drive: únicamente si ha activado la sincronización y solo en su propia carpeta. App Store y Google Play: validación de la suscripción.</p>
 <p>No vendemos sus datos ni los compartimos con anunciantes.</p>
 </section>
 <section>
-<h2>4. RETENCIÓN</h2>
+<h2>4. Retención</h2>
 <p>Los registros y mensajes permanecen almacenados hasta que los elimine o borre su cuenta. Las últimas cinco tareas, hábitos, objetivos y notas que haya eliminado permanecen en este teléfono en la sección «Eliminados recientemente» (puede recuperarlos o borrarlos definitivamente; nunca llegan al servidor ni a la copia de seguridad). Los datos de diagnóstico se conservan durante un máximo de 14 meses. Cuando se elimina una cuenta, se eliminan los datos del perfil, los chats y las solicitudes; los datos de diagnóstico anonimizados pueden permanecer, ya que no están vinculados a ninguna persona. La aplicación elimina su copia de seguridad de Google Drive mientras la sesión de Google siga siendo válida; cualquier copia restante puede eliminarse en la configuración de Google Drive.</p>
 </section>
 <section>
-<h2>5. SUS DERECHOS</h2>
+<h2>5. Sus derechos</h2>
 <p>En cualquier momento puede: desactivar el diagnóstico en los ajustes; desactivar la sincronización; ocultar su estado de conexión; eliminar registros y chats concretos; eliminar su cuenta junto con los datos almacenados en nuestros servidores mediante «Eliminar cuenta» (Ajustes → Cuenta); la opción «Restablecer todos los datos» borra únicamente los datos de este teléfono. Una cuenta que no se haya utilizado durante un periodo superior al que haya elegido (4 meses por defecto, de 1 a 12) se eliminará automáticamente junto con sus datos del servidor. Para obtener una copia de sus datos o para cualquier otra consulta, escriba a <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. MENORES</h2>
+<h2>6. Menores</h2>
 <p>La aplicación no está destinada a menores de 13 años. No recopilamos sus datos de forma deliberada.</p>
 </section>
 <section>
-<h2>7. MODIFICACIONES</h2>
+<h2>7. Modificaciones</h2>
 <p>Si realizamos cambios sustanciales en este documento, se lo volveremos a mostrar y le pediremos su consentimiento.</p>
 <p>Contacto: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>Qué datos trata el sitio</h2>
-<p>El sitio no usa analítica ni píxeles publicitarios. Su navegador envía al alojamiento datos técnicos de la solicitud (IP, tipo de dispositivo, dirección de la página). En las cookies y en localStorage solo se guarda el idioma elegido. Son datos funcionales: sin ellos el sitio no puede recordar el idioma. Las tipografías del sitio se cargan desde Google Fonts (Google puede ver su IP). El idioma se conserva hasta que borre las cookies.</p>
+<p>El sitio no usa analítica ni píxeles publicitarios. Su navegador envía al alojamiento datos técnicos de la solicitud (IP, tipo de dispositivo, dirección de la página). En las cookies y en localStorage solo se guardan el idioma elegido y la marca de que cerró el aviso de cookies. Son datos funcionales: sin ellos el sitio no puede recordar el idioma. Las tipografías del sitio se cargan desde Google Fonts (Google puede ver su IP). El idioma se conserva hasta que borre las cookies.</p>
 </section>
 </article>
 
@@ -289,7 +302,7 @@
 <p>Dies ist die WaveDay-App. In diesem Dokument wird erläutert, welche Daten die App erfasst, warum dies geschieht und welche Möglichkeiten Sie diesbezüglich haben.</p>
 </section>
 <section>
-<h2>1. WAS WIR VERARBEITEN</h2>
+<h2>1. Was wir verarbeiten</h2>
 <p><b>1.1. Kontodaten.</b> Wenn Sie sich mit Google oder per E-Mail anmelden, erhalten wir Ihre Benutzer-ID, Ihre E-Mail-Adresse, Ihren Namen und, sofern vorhanden, Ihr Profilbild. Die App funktioniert auch ohne Anmeldung, allerdings stehen dann Chats und die Synchronisierung nicht zur Verfügung.</p>
 <p><b>1.2. Öffentliches Profil.</b> Ihr @Benutzername, Ihr Name und Ihr Bild sind für andere Nutzer sichtbar – so finden andere Sie in Chats. Der Online-Status und die Zeit der letzten Sichtbarkeit werden ebenfalls gespeichert. Die Anzeige Ihres Status kann in den Datenschutzeinstellungen deaktiviert werden. Wenn Sie Ziele oder Beiträge in Ihrem Profil veröffentlichen, sind diese für alle sichtbar und werden auf unserem Server gespeichert, bis Sie sie entfernen.</p>
 <p><b>1.3. Ihre Daten.</b> Aufgaben, Gewohnheiten, Ziele, Notizen, geplante Ruhezeiten, der Verlauf der abgeschlossenen Aufgaben, Stimmung, Schlafzeiten, das Dankbarkeitstagebuch, der Speiseplan, Haltbarkeitsdaten und Lernkarten werden standardmäßig auf Ihrem Gerät gespeichert. Wenn Sie die Synchronisierung aktivieren, wird eine Kopie in Ihr eigenes Google Drive in einen App-Ordner übertragen, auf den nur Sie Zugriff haben.</p>
@@ -305,34 +318,34 @@
 <p><b>1.13. Anrufe.</b> Das Gespräch wird auf Ihren Telefonen verschlüsselt, und nur Sie und die andere Person können es hören; wir zeichnen nichts auf. Können sich die Telefone nicht direkt verbinden oder haben Sie „Meine IP bei Anrufen verbergen“ eingeschaltet, läuft der verschlüsselte Datenstrom über unseren Vermittlungsserver: Er sieht Netzwerkadressen und die Datenmenge, nicht den Inhalt, und speichert sie nicht. Bei einer direkten Verbindung könnte die andere Person technisch die IP-Adresse Ihres Geräts erfahren. Wer wen wann angerufen hat, wird nur in der Unterhaltung auf Ihren Telefonen gespeichert.</p>
 </section>
 <section>
-<h2>2. WARUM</h2>
+<h2>2. Warum</h2>
 <p>Konto- und Profildaten, damit Sie sich anmelden und von anderen Personen gefunden werden können. Einträge und Nachrichten, damit die App ihre Aufgaben erfüllen kann. Diagnosedaten, damit wir erkennen können, welche Funktionen genutzt werden und welche verwirrend sind, und um Fehler zu beheben. Käufe, damit kostenpflichtige Funktionen freigeschaltet werden.</p>
 </section>
 <section>
-<h2>3. AN WEN WIR DATEN WEITERGEBEN</h2>
+<h2>3. An wen wir Daten weitergeben</h2>
 <p>Google Firebase – Authentifizierung, Datenbank, Benachrichtigungen, Serverfunktionen. Google Cloud – Verarbeitung von Assistentenanfragen. Google Drive – nur, wenn Sie die Synchronisierung aktiviert haben, und ausschließlich in Ihren eigenen Ordner. App Store und Google Play – Überprüfung des Abonnements.</p>
 <p>Wir verkaufen Ihre Daten nicht und geben sie nicht an Werbetreibende weiter.</p>
 </section>
 <section>
-<h2>4. AUFBEWAHRUNG</h2>
+<h2>4. Aufbewahrung</h2>
 <p>Einträge und Nachrichten bleiben so lange gespeichert, bis Sie diese oder Ihr Konto löschen. Die letzten fünf von Ihnen gelöschten Aufgaben, Gewohnheiten, Ziele und Notizen verbleiben auf diesem Smartphone unter „Zuletzt gelöscht“ (Sie können sie wiederherstellen oder endgültig löschen; sie gelangen niemals auf den Server oder in das Backup). Diagnoseereignisse werden höchstens 14 Monate lang gespeichert. Wenn ein Konto gelöscht wird, werden Profil-, Chat- und Anfragedaten entfernt; anonymisierte Diagnosedaten können jedoch erhalten bleiben, da sie nicht mit einer Person verknüpft sind. Die App löscht ihr Google Drive-Backup, solange die Google-Sitzung gültig ist; verbleibende Kopien können in den Google Drive-Einstellungen entfernt werden.</p>
 </section>
 <section>
-<h2>5. IHRE RECHTE</h2>
+<h2>5. Ihre Rechte</h2>
 <p>Sie können jederzeit: die Diagnosefunktion in den Einstellungen deaktivieren; die Synchronisierung deaktivieren; Ihren Online-Status ausblenden; einzelne Einträge und Chats löschen; Ihr Konto samt der Daten auf unseren Servern über „Konto löschen“ löschen (Einstellungen → Konto; die Schaltfläche ist in der Sprache der App beschriftet); „Alle Daten zurücksetzen“ löscht nur die Daten auf diesem Smartphone. Ein Konto, das länger als der von Ihnen gewählte Zeitraum (standardmäßig 4 Monate, wählbar von 1 bis 12) nicht genutzt wurde, wird automatisch zusammen mit den dazugehörigen Daten auf dem Server gelöscht. Für eine Kopie Ihrer Daten oder bei sonstigen Fragen wenden Sie sich bitte an <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. KINDER</h2>
+<h2>6. Kinder</h2>
 <p>Die App ist nicht für Personen unter 13 Jahren bestimmt. Wir erheben wissentlich keine Daten von ihnen.</p>
 </section>
 <section>
-<h2>7. ÄNDERUNGEN</h2>
+<h2>7. Änderungen</h2>
 <p>Sollten wir dieses Dokument wesentlich ändern, werden wir es erneut anzeigen und Sie um Ihre Zustimmung bitten.</p>
 <p>Kontakt: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>Was die Website verarbeitet</h2>
-<p>Die Website verwendet weder Analyse-Tools noch Werbepixel. Ihr Browser übermittelt dem Hosting-Anbieter technische Anfragedaten (IP, Gerätetyp, Seitenadresse). In Cookies und localStorage wird nur die gewählte Sprache gespeichert. Diese Daten sind funktional: Ohne sie kann sich die Website die Sprache nicht merken. Die Schriftarten der Website werden von Google Fonts geladen (Google kann Ihre IP sehen). Die Sprache bleibt gespeichert, bis Sie die Cookies löschen.</p>
+<p>Die Website verwendet weder Analyse-Tools noch Werbepixel. Ihr Browser übermittelt dem Hosting-Anbieter technische Anfragedaten (IP, Gerätetyp, Seitenadresse). In Cookies und localStorage werden nur die gewählte Sprache und das Schließen des Cookie-Hinweises gespeichert. Diese Daten sind funktional: Ohne sie kann sich die Website die Sprache nicht merken. Die Schriftarten der Website werden von Google Fonts geladen (Google kann Ihre IP sehen). Die Sprache bleibt gespeichert, bis Sie die Cookies löschen.</p>
 </section>
 </article>
 
@@ -347,7 +360,7 @@
 <p>Este é o aplicativo WaveDay. Este documento explica o que o aplicativo coleta, por quê e o que você pode fazer a respeito.</p>
 </section>
 <section>
-<h2>1. O QUE NÓS TRATAMOS</h2>
+<h2>1. O que nós tratamos</h2>
 <p><b>1.1. Dados da conta.</b> Se você fizer login com o Google ou por e-mail, recebemos seu ID de usuário, endereço de e-mail, nome e foto de perfil, quando disponível. O app funciona sem fazer login, mas os chats e a sincronização não ficam disponíveis.</p>
 <p><b>1.2. Perfil público.</b> Seu @nome de usuário, nome e foto ficam visíveis para os outros usuários — é assim que as pessoas encontram você nos chats. O status online e a hora em que você foi visto pela última vez também ficam registrados junto com esses dados. Você pode desativar a exibição do seu status nas configurações de privacidade. Se você publicar metas ou posts no seu perfil, todo mundo poderá vê-los, e eles ficarão armazenados no nosso servidor até que você os remova.</p>
 <p><b>1.3. Seus registros.</b> Tarefas, hábitos, metas, anotações, descanso planejado, histórico de conclusão, humor, horas de sono, diário de gratidão, cardápio, datas de validade e cartões de memorização ficam salvos no seu aparelho por padrão. Se você ativar a sincronização, uma cópia vai para o seu próprio Google Drive, em uma pasta do app que só você pode acessar.</p>
@@ -363,34 +376,34 @@
 <p><b>1.13. Chamadas.</b> A conversa é criptografada nos seus telefones e só você e a outra pessoa podem ouvi-la; não fazemos gravações. Se os telefones não conseguirem se conectar diretamente, ou se você ativou “Ocultar meu IP nas chamadas”, o fluxo criptografado passa pelo nosso servidor intermediário: ele vê os endereços de rede e a quantidade de dados, não o conteúdo, e não os guarda. Em uma conexão direta, a outra pessoa poderia tecnicamente descobrir o endereço IP do seu dispositivo. Quem ligou para quem e quando fica guardado apenas na conversa nos seus telefones.</p>
 </section>
 <section>
-<h2>2. POR QUE</h2>
+<h2>2. Por que</h2>
 <p>Dados da conta e do perfil para que você possa fazer login e ser encontrado por outras pessoas. Registros e mensagens para que o app funcione direito. Diagnósticos para que possamos ver quais recursos são usados e quais causam confusão, além de corrigir falhas. Compras para que os recursos pagos sejam desbloqueados.</p>
 </section>
 <section>
-<h2>3. COM QUEM COMPARTILHAMOS</h2>
+<h2>3. Com quem compartilhamos</h2>
 <p>Google Firebase — autenticação, banco de dados, notificações, funções de servidor. Google Cloud — processamento de solicitações do assistente. Google Drive — só se você tiver ativado a sincronização, e apenas na sua própria pasta. App Store e Google Play — validação de assinatura.</p>
 <p>Não vendemos seus dados nem os compartilhamos com anunciantes.</p>
 </section>
 <section>
-<h2>4. RETENÇÃO</h2>
+<h2>4. Retenção</h2>
 <p>Registros e mensagens ficam guardados até você excluí-los ou excluir sua conta. As últimas cinco tarefas, hábitos, metas e anotações que você excluiu ficam neste celular em “Excluídos recentemente” (você pode recuperá-los ou apagá-los de vez; eles nunca chegam ao servidor nem ao backup). Eventos de diagnóstico são mantidos por no máximo 14 meses. Quando uma conta é excluída, os dados do perfil, do chat e das solicitações são removidos; diagnósticos anonimizados podem permanecer, já que não estão vinculados a uma pessoa. O app remove seu backup do Google Drive enquanto a sessão do Google permanecer válida; qualquer cópia restante pode ser removida nas configurações do Google Drive.</p>
 </section>
 <section>
-<h2>5. SEUS DIREITOS</h2>
+<h2>5. Seus direitos</h2>
 <p>A qualquer momento, você pode: desativar os diagnósticos nas configurações; desativar a sincronização; ocultar seu status de online; excluir registros e conversas individuais; excluir sua conta com os dados dos nossos servidores usando “Excluir conta” (Configurações → Conta; o botão aparece no idioma do app). A opção “Redefinir todos os dados” apaga apenas os dados deste celular. Uma conta que não for usada por mais tempo do que o período que você escolheu (4 meses por padrão, de 1 a 12) é excluída automaticamente, junto com seus dados no servidor. Para obter uma cópia dos seus dados ou tirar qualquer outra dúvida, escreva para <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. CRIANÇAS</h2>
+<h2>6. Crianças</h2>
 <p>O aplicativo não é destinado a menores de 13 anos. Não coletamos os dados dessas pessoas de forma intencional.</p>
 </section>
 <section>
-<h2>7. ALTERAÇÕES</h2>
+<h2>7. Alterações</h2>
 <p>Se fizermos alterações significativas neste documento, vamos mostrá-lo de novo e pedir seu consentimento.</p>
 <p>Contato: <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>O que o site trata</h2>
-<p>O site não usa ferramentas de análise nem pixels de publicidade. Seu navegador envia à hospedagem dados técnicos da requisição (IP, tipo de dispositivo, endereço da página). Em cookies e no localStorage é salvo apenas o idioma escolhido. São dados funcionais: sem eles o site não consegue lembrar o idioma. As fontes do site são carregadas do Google Fonts (o Google pode ver seu IP). O idioma é mantido até você limpar os cookies.</p>
+<p>O site não usa ferramentas de análise nem pixels de publicidade. Seu navegador envia à hospedagem dados técnicos da requisição (IP, tipo de dispositivo, endereço da página). Em cookies e no localStorage são salvos apenas o idioma escolhido e a informação de que você fechou o aviso de cookies. São dados funcionais: sem eles o site não consegue lembrar o idioma. As fontes do site são carregadas do Google Fonts (o Google pode ver seu IP). O idioma é mantido até você limpar os cookies.</p>
 </section>
 </article>
 
@@ -405,7 +418,7 @@
 <p>Voici l'application WaveDay. Ce document explique quelles données l'application collecte, pourquoi, et ce que vous pouvez faire à ce sujet.</p>
 </section>
 <section>
-<h2>1. LES DONNÉES QUE NOUS TRAITONS</h2>
+<h2>1. Les données que nous traitons</h2>
 <p><b>1.1. Données de compte.</b> Si vous vous connectez via Google ou par e-mail, nous recevons votre identifiant utilisateur, votre adresse e-mail, votre nom et votre photo de profil, le cas échéant. L’application fonctionne sans connexion, mais les discussions et la synchronisation ne sont alors pas disponibles.</p>
 <p><b>1.2. Profil public.</b> Votre @nomdutilisateur, votre nom et votre photo sont visibles par les autres utilisateurs : c’est ainsi que les gens vous trouvent dans les discussions. Votre statut en ligne et l’heure de votre dernière connexion sont également enregistrés. Vous pouvez désactiver l’affichage de votre statut dans les paramètres de confidentialité. Si vous publiez des objectifs ou des messages sur votre profil, tout le monde peut les voir et ils sont conservés sur notre serveur jusqu’à ce que vous les supprimiez.</p>
 <p><b>1.3. Vos données.</b> Les tâches, habitudes, objectifs, notes, temps de repos prévus, historique d’achèvement, humeur, heures de sommeil, journal de gratitude, menu, dates de péremption et cartes mémoire sont stockés par défaut sur votre appareil. Si vous activez la synchronisation, une copie est transférée sur votre propre Google Drive, dans un dossier de l’application auquel vous seul avez accès.</p>
@@ -421,92 +434,51 @@
 <p><b>1.13. Appels.</b> La conversation est chiffrée sur vos téléphones, et seules vous et l’autre personne pouvez l’entendre ; nous ne faisons aucun enregistrement. Si les téléphones ne peuvent pas se connecter directement, ou si vous avez activé « Masquer mon IP pendant les appels », le flux chiffré passe par notre serveur relais : il voit les adresses réseau et la quantité de données, pas le contenu, et ne les conserve pas. En connexion directe, l’autre personne pourrait techniquement connaître l’adresse IP de votre appareil. Qui a appelé qui et quand n’est conservé que dans la conversation sur vos téléphones.</p>
 </section>
 <section>
-<h2>2. POURQUOI</h2>
+<h2>2. Pourquoi</h2>
 <p>Données de compte et de profil afin que vous puissiez vous connecter et être trouvé par d’autres utilisateurs. Historique et messages afin que l’application puisse fonctionner correctement. Données de diagnostic afin que nous puissions identifier les fonctionnalités utilisées et celles qui prêtent à confusion, et corriger les dysfonctionnements. Achats afin de débloquer les fonctionnalités payantes.</p>
 </section>
 <section>
-<h2>3. AVEC QUI PARTAGEONS-NOUS CES DONNÉES ?</h2>
+<h2>3. Avec qui partageons-nous ces données ?</h2>
 <p>Google Firebase — authentification, base de données, notifications, fonctions serveur. Google Cloud — traitement des demandes de l'assistant. Google Drive — uniquement si vous avez activé la synchronisation, et uniquement dans votre propre dossier. App Store et Google Play — validation de l'abonnement.</p>
 <p>Nous ne vendons pas vos données et ne les partageons pas avec des annonceurs.</p>
 </section>
 <section>
-<h2>4. CONSERVATION</h2>
+<h2>4. Conservation</h2>
 <p>Les enregistrements et les messages sont conservés jusqu’à ce que vous les supprimiez ou que vous supprimiez votre compte. Les cinq dernières tâches, habitudes, objectifs et notes que vous avez supprimés restent sur ce téléphone dans la rubrique « Supprimés récemment » (vous pouvez les restaurer ou les effacer définitivement ; ils ne sont jamais transmis au serveur ni à la sauvegarde). Les événements de diagnostic sont conservés pendant 14 mois au maximum. Lorsqu’un compte est supprimé, les données relatives au profil, au chat et aux demandes sont supprimées ; les données de diagnostic anonymisées peuvent être conservées, car elles ne sont pas associées à une personne. L’application supprime sa sauvegarde Google Drive tant que la session Google reste valide ; toute copie restante peut être supprimée dans les paramètres de Google Drive.</p>
 </section>
 <section>
-<h2>5. VOS DROITS</h2>
+<h2>5. Vos droits</h2>
 <p>À tout moment, vous pouvez : désactiver les diagnostics dans les paramètres ; désactiver la synchronisation ; masquer votre statut en ligne ; supprimer des enregistrements et des discussions individuels ; supprimer votre compte ainsi que les données stockées sur nos serveurs à l’aide de l’option « Supprimer le compte » (Paramètres → Compte ; le bouton est libellé dans la langue de l’application). L’option « Réinitialiser toutes les données » efface uniquement les données présentes sur ce téléphone. Un compte qui n’a pas été utilisé pendant une durée supérieure à celle que vous avez choisie (4 mois par défaut, de 1 à 12) est automatiquement supprimé, ainsi que ses données sur le serveur. Pour obtenir une copie de vos données ou pour toute autre question, veuillez écrire à <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>.</p>
 </section>
 <section>
-<h2>6. ENFANTS</h2>
+<h2>6. Enfants</h2>
 <p>L'application n'est pas destinée aux personnes âgées de moins de 13 ans. Nous ne collectons pas sciemment leurs données.</p>
 </section>
 <section>
-<h2>7. MODIFICATIONS</h2>
+<h2>7. Modifications</h2>
 <p>Si nous apportons des modifications substantielles à ce document, nous vous le présenterons à nouveau et vous demanderons votre consentement.</p>
 <p>Contact : <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a></p>
 </section>
 <section>
 <h2>Les données traitées par le site</h2>
-<p>Le site n’utilise ni outil d’analyse ni pixel publicitaire. Votre navigateur transmet à l’hébergeur des données techniques de requête (adresse IP, type d’appareil, adresse de la page). Les cookies et le localStorage ne conservent que la langue choisie. Ces données sont fonctionnelles : sans elles, le site ne peut pas mémoriser la langue. Les polices du site sont chargées depuis Google Fonts (Google peut voir votre IP). La langue est conservée jusqu’à la suppression des cookies.</p>
+<p>Le site n’utilise ni outil d’analyse ni pixel publicitaire. Votre navigateur transmet à l’hébergeur des données techniques de requête (adresse IP, type d’appareil, adresse de la page). Les cookies et le localStorage ne conservent que la langue choisie et le fait que vous avez fermé le bandeau des cookies. Ces données sont fonctionnelles : sans elles, le site ne peut pas mémoriser la langue. Les polices du site sont chargées depuis Google Fonts (Google peut voir votre IP). La langue est conservée jusqu’à la suppression des cookies.</p>
 </section>
 </article>
 
-<nav class="docs" aria-label="Документы" lang="ru" data-lang="ru">
-  <a href="../privacy/" aria-current="page">Политика конфиденциальности</a>
-  <a href="../terms/">Условия использования</a>
-  <a href="../delete-account/">Удаление данных</a>
-  <a href="../support/">Поддержка</a>
-</nav>
-<nav class="docs" aria-label="Documents" lang="en" data-lang="en" hidden>
-  <a href="../privacy/" aria-current="page">Privacy Policy</a>
-  <a href="../terms/">Terms of Use</a>
-  <a href="../delete-account/">Data deletion</a>
-  <a href="../support/">Support</a>
-</nav>
-<nav class="docs" aria-label="Документи" lang="uk" data-lang="uk" hidden>
-  <a href="../privacy/" aria-current="page">Політика конфіденційності</a>
-  <a href="../terms/">Умови використання</a>
-  <a href="../delete-account/">Видалення даних</a>
-  <a href="../support/">Підтримка</a>
-</nav>
-<nav class="docs" aria-label="Documentos" lang="es" data-lang="es" hidden>
-  <a href="../privacy/" aria-current="page">Política de privacidad</a>
-  <a href="../terms/">Términos de uso</a>
-  <a href="../delete-account/">Eliminación de datos</a>
-  <a href="../support/">Soporte</a>
-</nav>
-<nav class="docs" aria-label="Dokumente" lang="de" data-lang="de" hidden>
-  <a href="../privacy/" aria-current="page">Datenschutzerklärung</a>
-  <a href="../terms/">Nutzungsbedingungen</a>
-  <a href="../delete-account/">Datenlöschung</a>
-  <a href="../support/">Support</a>
-</nav>
-<nav class="docs" aria-label="Documentos" lang="pt" data-lang="pt" hidden>
-  <a href="../privacy/" aria-current="page">Política de Privacidade</a>
-  <a href="../terms/">Termos de Uso</a>
-  <a href="../delete-account/">Exclusão de dados</a>
-  <a href="../support/">Suporte</a>
-</nav>
-<nav class="docs" aria-label="Documents" lang="fr" data-lang="fr" hidden>
-  <a href="../privacy/" aria-current="page">Politique de confidentialité</a>
-  <a href="../terms/">Conditions d’utilisation</a>
-  <a href="../delete-account/">Suppression des données</a>
-  <a href="../support/">Assistance</a>
-</nav>
 </main>
 <footer class="foot">
-  <p class="foot__brand">WaveSign Studio · WaveDay</p>
-  <div class="foot__links">
-    <a href="../">Главная</a>
-    <a href="../privacy/">Политика конфиденциальности</a>
-    <a href="../terms/">Условия</a>
-    <a href="../delete-account/">Удаление данных</a>
-    <a href="../support/">Поддержка</a>
-    <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
-  </div>
-  <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
-</footer>
+      <p class="foot__brand" data-i18n="footerDesc">Планер от WaveSign Studio</p>
+      <div class="foot__links">
+        <a href="../whats-new/" data-i18n="whatsNew">Что нового</a>
+        <a href="../privacy/" data-i18n="privacy">Политика конфиденциальности</a>
+        <a href="../terms/" data-i18n="terms">Условия</a>
+        <a href="../delete-account/" data-i18n="deleteAccount">Удаление данных</a>
+        <a href="../feedback/" data-i18n="footerFeedback">Ошибки и идеи</a>
+        <a href="../support/" data-i18n="navSupport">Поддержка</a>
+        <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
+      </div>
+      <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
+    </footer>
 </div>
 </div>
 <script>window.LEGAL_TITLES = {"ru": "Политика конфиденциальности — WaveDay", "en": "Privacy Policy — WaveDay", "uk": "Політика конфіденційності — WaveDay", "es": "Política de privacidad — WaveDay", "de": "Datenschutzerklärung — WaveDay", "pt": "Política de Privacidade — WaveDay", "fr": "Politique de confidentialité — WaveDay"};</script>
