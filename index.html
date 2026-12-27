@@ -56,7 +56,7 @@
           <p class="hero__lead" data-i18n="heroLead">Планер для Android: дела, привычки, цели и заметки, а ещё чат с друзьями и помощник Вейви. Планировать можно без аккаунта.</p>
           <div class="get">
             <a class="store-badge" id="playBtn" href="#download" hidden data-i18n-aria="playBadgeAria" aria-label="Get it on Google Play"><img src="assets/google-play-badge.png" width="320" height="320" alt=""></a>
-            <div><b data-i18n="ctaTitle">Скоро в Google Play</b> <span data-i18n="ctaLead">Версия 1.4.8</span></div>
+            <div><b data-i18n="ctaTitle">Скоро в Google Play</b> <span data-i18n="ctaLead">Версия 1.7.5</span></div>
           </div>
           <a class="btn" href="#all" data-i18n="heroMore" style="margin-top:28px">Все функции</a>
         </div>
@@ -276,19 +276,55 @@
 
       <section class="block" id="plans">
         <h2 data-i18n="plansTitle">Тарифы</h2>
-        <p class="lead" data-i18n="plansLead">Планер и статистика бесплатны. Платные тарифы поднимают лимиты. Цены покажет Google Play.</p>
-        <div class="plans"><table>
-          <thead><tr><td></td><th scope="col">Free</th><th scope="col">Pro</th><th scope="col">Max</th></tr></thead>
-          <tbody>
-            <tr><th scope="row" data-i18n="plan0">Сообщения Вейви с ИИ в день</th><td>5</td><td>20</td><td data-i18n="plan0_2">без лимита*</td></tr>
-            <tr><th scope="row" data-i18n="plan1">Задачи и файлы в чаты за сутки</th><td>7</td><td data-i18n="plan1_1">без лимита</td><td data-i18n="plan1_2">без лимита</td></tr>
-            <tr><th scope="row" data-i18n="plan2">Разделы</th><td>3</td><td>10</td><td>50</td></tr>
-            <tr><th scope="row" data-i18n="plan3">Свои награды</th><td>2</td><td>10</td><td data-i18n="plan3_2">без лимита</td></tr>
-            <tr><th scope="row" data-i18n="plan4">Закреплённые чаты и папки</th><td data-i18n="plan4_0">по 5</td><td data-i18n="plan4_1">без лимита (папок до 50)</td><td data-i18n="plan4_2">без лимита (папок до 50)</td></tr>
-            <tr><th scope="row" data-i18n="plan5">Своя тема, все виджеты, меню от Вейви, свои категории карточек и сроков</th><td>—</td><td data-i18n="plan5_1">есть</td><td data-i18n="plan5_2">есть</td></tr>
-          </tbody>
-        </table></div>
-        <p class="note" data-i18n="plansNote">* У Max есть технический предел: 500 сообщений в день.</p>
+        <p class="lead" data-i18n="plansLead">Планер и статистика бесплатны. Платные тарифы поднимают лимиты.</p>
+        <div class="plans">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="plan__for" data-i18n="freeDesc">Бесплатно и без ограничений по времени</p>
+            <ul>
+              <li data-i18n="freeF0">Дела, привычки, цели, заметки</li>
+              <li data-i18n="freeF1">Вейви с ИИ: 5 сообщений в день</li>
+              <li data-i18n="freeF2">7 отправок в чаты в день</li>
+              <li data-i18n="freeF3">5 закреплённых чатов и 5 папок</li>
+              <li data-i18n="freeF4">3 раздела</li>
+              <li data-i18n="freeF5">2 награды</li>
+              <li data-i18n="freeF6">Темы «Волна», «Готика» и «Зефир»</li>
+              <li data-i18n="freeF7">Лапки</li>
+            </ul>
+          </article>
+          <article class="plan">
+            <h3>Pro</h3>
+            <p class="plan__for" data-i18n="proDesc">Для доступа ко всем функциям</p>
+            <ul>
+              <li data-i18n="proF0">Всё из Free</li>
+              <li data-i18n="proF1">Вейви с ИИ: 20 сообщений в день</li>
+              <li data-i18n="proF2">Меню и план дня от Вейви</li>
+              <li data-i18n="proF3">Отправки в чаты без лимита</li>
+              <li data-i18n="proF4">Общие папки</li>
+              <li data-i18n="proF5">Закреплённые чаты без лимита, до 50 папок</li>
+              <li data-i18n="proF6">Своя тема оформления</li>
+              <li data-i18n="proF7">Все виджеты</li>
+              <li data-i18n="proF8">Свои категории карточек и сроков</li>
+              <li data-i18n="proF9">10 разделов</li>
+              <li data-i18n="proF10">10 наград</li>
+            </ul>
+            <p class="plan__price"><b>$4.99</b> <span data-i18n="perMonth">в месяц</span></p>
+            <p class="plan__for" data-i18n="proYear">или $35.99 в год</p>
+          </article>
+          <article class="plan">
+            <h3>Max</h3>
+            <p class="plan__for" data-i18n="maxDesc">Для активного использования</p>
+            <ul>
+              <li data-i18n="maxF0">Всё из Pro</li>
+              <li data-i18n="maxF1">Вейви с ИИ без лимита*</li>
+              <li data-i18n="maxF2">Награды без лимита</li>
+              <li data-i18n="maxF3">50 разделов</li>
+            </ul>
+            <p class="plan__price"><b>$10.99</b> <span data-i18n="perMonth">в месяц</span></p>
+            <p class="plan__for" data-i18n="maxYear">или $83.99 в год</p>
+          </article>
+        </div>
+        <p class="note" data-i18n="plansNote">* До 500 сообщений в день. Цену в вашей валюте покажет Google Play. Подписка продлевается автоматически, отменить её можно в любой момент.</p>
       </section>
 
       <section class="block" id="privacy">
@@ -329,7 +365,7 @@
       <section class="block" id="download">
         <h2 data-i18n="ctaTitle">Скоро в Google Play</h2>
         <a class="store-badge" id="playBtn2" href="#download" hidden data-i18n-aria="playBadgeAria" aria-label="Get it on Google Play" style="margin-top:20px"><img src="assets/google-play-badge.png" width="320" height="320" alt=""></a>
-        <p class="lead" data-i18n="ctaLead">Версия 1.4.8</p>
+        <p class="lead" data-i18n="ctaLead">Версия 1.7.5</p>
         <a class="more" href="whats-new/" data-i18n="whatsNew">Что нового</a>
       </section>
     </main>
