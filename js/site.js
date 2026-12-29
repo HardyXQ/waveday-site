@@ -95,8 +95,6 @@ const locales = {
     terms: 'Условия',
     deleteAccount: 'Удаление данных',
     footerFeedback: 'Ошибки и идеи',
-    cookie: "Сайт запоминает только язык и что вы закрыли эту плашку. Аналитики нет.",
-    cookieOk: 'Понятно',
     title: 'WaveDay — планер, привычки и закрытый чат',
     description: "WaveDay: планер для Android с делами, привычками, целями, чатами со сквозным шифрованием и помощником Вейви.",
     allTitle: "Всё, что есть в WaveDay",
@@ -297,8 +295,6 @@ const locales = {
     terms: 'Умови',
     deleteAccount: 'Видалення даних',
     footerFeedback: 'Помилки та ідеї',
-    cookie: "Сайт запам’ятовує лише мову та що ви закрили це повідомлення. Аналітики немає.",
-    cookieOk: 'Зрозуміло',
     title: 'WaveDay — планер, звички і закритий чат',
     description: "WaveDay: планер для Android зі справами, звичками, цілями, чатами з наскрізним шифруванням і помічником Вейві.",
     allTitle: "Усе, що є у WaveDay",
@@ -499,8 +495,6 @@ const locales = {
     terms: 'Terms',
     deleteAccount: 'Data deletion',
     footerFeedback: 'Bugs and ideas',
-    cookie: "The site remembers only your language and that you closed this notice. No analytics.",
-    cookieOk: 'Got it',
     title: 'WaveDay — planner, habits and sealed chat',
     description: "WaveDay: an Android planner with tasks, habits, goals, end-to-end encrypted chats and Wavy the assistant.",
     allTitle: "Everything in WaveDay",
@@ -706,22 +700,6 @@ function initNav() {
   });
 }
 
-function initCookie() {
-  var box = document.getElementById('cookieNotice');
-  var ok = document.getElementById('cookieOk');
-  if (!box || !ok) return;
-  try {
-    if (localStorage.getItem('waveday-cookie-ok')) return;
-  } catch (e) {}
-  box.hidden = false;
-  window.setTimeout(function () { box.classList.add('is-visible'); }, 800);
-  ok.addEventListener('click', function () {
-    try { localStorage.setItem('waveday-cookie-ok', '1'); } catch (e) {}
-    box.classList.remove('is-visible');
-    window.setTimeout(function () { box.hidden = true; }, 300);
-  });
-}
-
 (function () {
   var q = norm(new URLSearchParams(location.search).get('lang'));
   var lang = q || stored() || deviceLang() || 'en';
@@ -735,5 +713,4 @@ function initCookie() {
   });
   setPlayButtons();
   initNav();
-  initCookie();
 })();
