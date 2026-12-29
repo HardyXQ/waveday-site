@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Меню в WaveDay</title>
+<meta name="description" content="Меню, которым с вами поделились в WaveDay.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E8E5FD">
+<meta property="og:title" content="Меню в WaveDay">
+<meta property="og:description" content="Меню, которым с вами поделились в WaveDay.">
+<meta property="og:image" content="https://waveday.wavesign.art/new_logo.png">
+<link rel="icon" type="image/png" href="../new_logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Pixelify+Sans&amp;family=Playfair+Display:wght@400..600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/legal.css">
+</head>
+<body>
+<div class="frame">
+<div class="card">
+<header class="bar" id="siteBar">
+      <a class="brand-mini" href="../" aria-label="WaveSign"><img src="../new_logo.png" alt=""><span>WaveSign</span></a>
+      <nav class="bar__nav" data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-i18n="navSupport">Поддержка</a>
+      </nav>
+      <div class="bar__tools">
+        <a class="bar__site-link" href="https://wavesign.art/" rel="noopener noreferrer">wavesign.art</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" data-set-lang="uk" aria-pressed="false">UA</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+          <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+          <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+          <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menuLabel" aria-label="Меню">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" id="mobileNav" hidden data-i18n-aria="menuLabel" aria-label="Меню">
+      <a href="../#features" data-nav-close data-i18n="navFeatures">Возможности</a>
+      <a href="../#chat" data-nav-close data-i18n="navChat">Чат</a>
+      <a href="../#plans" data-nav-close data-i18n="plansTitle">Тарифы</a>
+      <a href="../#privacy" data-nav-close data-i18n="navPrivacy">Приватность</a>
+      <a href="../support/" data-nav-close data-i18n="navSupport">Поддержка</a>
+      <a href="../whats-new/" data-nav-close data-i18n="whatsNew">Что нового</a>
+      <a href="../feedback/" data-nav-close data-i18n="footerFeedback">Ошибки и идеи</a>
+    </nav>
+<main class="legal-main">
+<a class="home" href="../" lang="ru" data-lang="ru">&larr; На главную</a>
+<a class="home" href="../" lang="uk" data-lang="uk" hidden>&larr; На головну</a>
+<a class="home" href="../" lang="en" data-lang="en" hidden>&larr; Back to home</a>
+<a class="home" href="../" lang="es" data-lang="es" hidden>&larr; Volver al inicio</a>
+<a class="home" href="../" lang="de" data-lang="de" hidden>&larr; Zur Startseite</a>
+<a class="home" href="../" lang="pt" data-lang="pt" hidden>&larr; Voltar ao início</a>
+<a class="home" href="../" lang="fr" data-lang="fr" hidden>&larr; Retour à l’accueil</a>
+
+<article class="doc" id="menu" aria-live="polite">
+<noscript><p>JavaScript</p></noscript>
+</article>
+</main>
+<footer class="foot">
+      <p class="foot__brand" data-i18n="footerDesc">Планер от WaveSign Studio</p>
+      <div class="foot__links">
+        <a href="../whats-new/" data-i18n="whatsNew">Что нового</a>
+        <a href="../privacy/" data-i18n="privacy">Политика конфиденциальности</a>
+        <a href="../terms/" data-i18n="terms">Условия</a>
+        <a href="../delete-account/" data-i18n="deleteAccount">Удаление данных</a>
+        <a href="../feedback/" data-i18n="footerFeedback">Ошибки и идеи</a>
+        <a href="../support/" data-i18n="navSupport">Поддержка</a>
+        <a href="mailto:wavesign.art@gmail.com">wavesign.art@gmail.com</a>
+      </div>
+      <p class="foot__copy" data-rights>© 2026 WaveSign Studio. Все права защищены.</p>
+    </footer>
+</div>
+</div>
+<script src="../js/legal.js"></script>
+<script src="../js/menu.js"></script>
+</body>
+</html>
