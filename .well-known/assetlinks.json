@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wavesign.waveday",
+      "sha256_cert_fingerprints": [
+        "7E:3E:AD:55:FB:8C:F1:F9:1A:E5:DE:22:50:8D:6C:A7:49:62:80:0C:9B:9E:ED:9C:60:24:80:00:5D:13:AB:87"
+      ]
+    }
+  }
+]
